@@ -27,7 +27,7 @@ Por rápido queremos decir que si piensas que es está tardando mucho, probablem
 
 ## Bonus
 * El servidor confirma cada señal recibida mandando una señal al cliente.
-* Soporta los caracteres `Unicode`.
+* Soporta los caracteres [Unicode](https://blog.emojipedia.org/whats-new-in-unicode-12-0/).
 
 ***
 
