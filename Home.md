@@ -29,6 +29,8 @@ Por rápido queremos decir que si piensas que es está tardando mucho, probablem
 * El servidor confirma cada señal recibida mandando una señal al cliente.
 * Soporta los caracteres `Unicode`.
 
+***
+
 ## Funciones permitidas
 * `write`       ~ Escribe en un file descriptor
 * ft_printf y cualquier equivalente que TÚ hayas programado
