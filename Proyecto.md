@@ -241,12 +241,12 @@ static int	ft_send_bits(char ch, int pid)
 	i = 8;
 	while (i--)
 	{
-		bit = (c >> bit) & 1;
-		if (bit)
-			if (kill(pid, SIGUSR1) == -1) //Si es '1' manda SIGUSR1
-				return (0);
+		bit = (c >> i) & 1;
 		if (!bit)
-			if (kill(pid, SIGUSR2) == -1) //Si es '0' manda SIGUSR2
+			if (kill(pid, SIGUSR1) == -1) //Si es '0' manda SIGUSR1
+				return (0);
+		if (bit)
+			if (kill(pid, SIGUSR2) == -1) //Si es '1' manda SIGUSR2
 				return (0);
 		usleep(50);
 	}
