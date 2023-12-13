@@ -249,7 +249,6 @@ static int	ft_send_bits(char ch, int pid)
 			if (kill(pid, SIGUSR2) == -1) //Si es '0' manda SIGUSR2
 				return (0);
 		usleep(50);
-		i++;
 	}
 	return (1);
 }
