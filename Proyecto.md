@@ -278,7 +278,7 @@ Ahora desde server tenemos que recomponer esos bits y transformarlos en un carac
 
 > BITS = 01100001 <br />
 > Num = 97 <br />
-> 01100001 -> 97 -> a -> 97 <br />
+> 01100001 -> 97 -> a <br />
 
 ### Version ATOI_BASE
 > Recogera todos los bits en una cadena de ocho chars y luego lo pasara a base decimal.
