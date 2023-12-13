@@ -177,7 +177,6 @@ static int	ft_send_bits(char *bin, int pid)
 }
 ```
 > Llamo a ft_send_bits cuando ya tengo mi str con el codigo binario del caracter
-> Hacerlo de esta forma, comporta que los caracteres `Unicode` no sean compatibles.
 
 ``` c
 static int	ft_send_str(char *mess, int pid)
@@ -205,6 +204,7 @@ static int	ft_send_str(char *mess, int pid)
 	return (1);
 }
 ```
+> Hacerlo de esta forma, comporta que los caracteres `Unicode` no sean compatibles.
 
 ### Version con operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
@@ -304,7 +304,6 @@ void	ft_print_sig(int sig)
 }
 ```
 2. ATOI_BASE
-> Si se usa con 
 ``` c
 static int	ft_accepted(char c, int base)
 {
@@ -351,6 +350,8 @@ int	ft_atoi_base(const char *str, int base)
 	return (find * sign);
 }
 ```
+> Si en client se ha mandado con [https://github.com/Sulig/Minitalk/wiki/Proyecto#version-con-operadores-de-bits](Operadores de BITS)
+> Puede soportar los `Unicode`
 
 ### Version con operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
