@@ -173,8 +173,8 @@ static int	ft_send_bits(char *bin, int pid)
 > Llamo a ft_send_bits cuando ya tengo mi str con el codigo binario del caracter
 > Hacerlo de esta forma, comporta que los caracteres `Unicode` no sean compatibles.
 
-### Version para manejar BITS
-> Necesita conocimiento para manejar bits con `>>` `&` `|`
+### Version con operadores de BITS
+> Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
 
 [Convert character to BIN](https://github.com/filunieto/minitalk_git/wiki/Project#2nd-step-convert-ascii-character-to-binary-character)
 ***
