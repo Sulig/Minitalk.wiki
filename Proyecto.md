@@ -304,6 +304,7 @@ void	ft_print_sig(int sig)
 }
 ```
 2. ATOI_BASE
+> Si se usa con 
 ``` c
 static int	ft_accepted(char c, int base)
 {
