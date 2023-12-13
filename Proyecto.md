@@ -176,5 +176,25 @@ static int	ft_send_bits(char *bin, int pid)
 ### Version con operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
 
-[Convert character to BIN](https://github.com/filunieto/minitalk_git/wiki/Project#2nd-step-convert-ascii-character-to-binary-character)
+Para recoger un bit de un char, se usa:
+``` c
+(c >> bit) & 1 // bit es una variable que deberias inicializar como 8
+```
+
+Si lo que queremos es printear todos los bits, podemos incluirlo en un bucle:
+``` c
+#include <stdio.h>
+
+int	main(void) 
+{
+	char	c;
+	int		bit;
+
+	c = 'a';
+	bit = 8;
+	while (bit--)
+		printf("%d", (c >> bit) & 1);
+	return 0;
+}
+```
 ***
