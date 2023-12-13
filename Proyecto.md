@@ -350,8 +350,8 @@ int	ft_atoi_base(const char *str, int base)
 	return (find * sign);
 }
 ```
-> Si en client se ha mandado con [https://github.com/Sulig/Minitalk/wiki/Proyecto#version-con-operadores-de-bits](Operadores de BITS)
-> Puede soportar los `Unicode`
+> Si en `client` se ha mandado con [Operadores de BITS](https://github.com/Sulig/Minitalk/wiki/Proyecto#version-con-operadores-de-bits)
+> <br /> Puede soportar los `Unicode`
 
 ### Version con operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
