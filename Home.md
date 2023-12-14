@@ -46,11 +46,11 @@ Por rápido queremos decir que si piensas que es está tardando mucho, probablem
 
 ====
 
-* [getpid](https://man7.org/linux/man-pages/man2/getpid.2.html)      ~ Recupera el PID ID del proceso en ejecucion
-* [signal](https://man7.org/linux/man-pages/man2/signal.2.html)      ~ overview of signals
+* [getpid](https://man7.org/linux/man-pages/man2/getpid.2.html)      ~ Recupera el `PID ID` del proceso en ejecucion
+* [signal](https://man7.org/linux/man-pages/man2/signal.2.html)      ~ Capta señales
 * [sigemptyset](https://man7.org/linux/man-pages/man3/sigemptyset.3p.html) ~ Initialize and empty a signal set
 * [sigaddset](https://man7.org/linux/man-pages/man3/sigaddset.3p.html)   ~ add a signal to a signal set
-* [sigaction](https://man7.org/linux/man-pages/man2/sigaction.2.html)   ~ examine and change a signal action
-* [kill](https://man7.org/linux/man-pages/man2/kill.2.html)        ~ Envia una señal a un PID concreto
+* [sigaction](https://man7.org/linux/man-pages/man2/sigaction.2.html)   ~ Capta `señales`, capta el `PID` del comunicador, y bloquea otras señales
+* [kill](https://man7.org/linux/man-pages/man2/kill.2.html)        ~ Envia una `señal` a un `PID` concreto
 
 ***
