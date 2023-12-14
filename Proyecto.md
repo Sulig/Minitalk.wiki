@@ -236,7 +236,7 @@ Solo queda mandar los bits:
 static int	ft_send_bits(char ch, int pid)
 {
 	size_t	i;
-	int		bit;
+	size_t	bit;
 
 	i = 8;
 	while (i--)
