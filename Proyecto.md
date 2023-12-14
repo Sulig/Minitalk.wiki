@@ -209,9 +209,9 @@ static int	ft_send_str(char *mess, int pid)
 ### Version con operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
 
-Para recoger un bit de `X pos` de un `char`, se usa:
+Para recoger un `bit` de `X pos` de un `caracter`, se usa:
 ``` c
-(c >> bit) & 1 // _bit_ es una variable que deberias inicializar como 8
+(c >> bit) & 1 // `bit` es una variable que deberias inicializar como 8
 ```
 
 Si lo que queremos es printear todos los bits, podemos incluirlo en un bucle:
@@ -355,4 +355,31 @@ int	ft_atoi_base(const char *str, int base)
 
 ### Version con operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
+
+Para cambiar un `bit` de `X pos` en un `caracter`, se usa:
+``` c
+ch |= (1 << bit); // `bit` es una variable que deberias inicializar como 7
+```
+> _**Por que inicializar a 7?**_ <br />
+> Porque un `char` no deja de ser un `array de bits`, **la primera posicion siempre es `0`**. <br />
+> Por lo tanto, **la ultima posicion es:** `longitud - 1` => `7`
+
+``` c
+void	ft_print_sig(int sig)
+{
+	static char	ch;
+	static int	bit = 7;
+
+	if (bit == 7)
+		ch = 0;
+	if (sig == SIGUSR2) //Cuando recibe SIGUSR2, quiero que modifique el bit a 1
+		ch |= (1 << bit);
+	bit--;
+	if (bit == -1)
+	{
+		ft_printf("%c", ch);
+		bit = 7;
+	}
+}
+```
 
