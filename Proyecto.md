@@ -206,7 +206,7 @@ static int	ft_send_str(char *mess, int pid)
 ```
 > Hacerlo de esta forma, comporta que los caracteres `Unicode` no sean compatibles.
 
-### Version con operadores de BITS
+### Version con Operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
 
 Para recoger un `bit` de `X pos` de un `caracter`, se usa:
@@ -290,10 +290,8 @@ void	ft_print_sig(int sig)
 	static int	bit = 0;
 
 	if (bit == 0)
-		ft_bzero(bin, 8);
-	if (sig == SIGUSR1)
-		bin[bit] = '0';
-	else if (sig == SIGUSR2)
+		ft_memcpy(bin, "00000000", 8);
+	if (sig == SIGUSR2)
 		bin[bit] = '1';
 	bit++;
 	if (bit == 8)
@@ -353,7 +351,7 @@ int	ft_atoi_base(const char *str, int base)
 > Si en `client` se ha mandado con [Operadores de BITS](https://github.com/Sulig/Minitalk/wiki/Proyecto#version-con-operadores-de-bits)
 > <br /> Puede soportar los `Unicode`
 
-### Version con operadores de BITS
+### Version con Operadores de BITS
 > Se pueden manejar bits con estos operadores: `&`, `|`, `^`, `~`, `<<` y `>>`
 
 Para cambiar un `bit` de `X pos` en un `caracter`, se usa:
@@ -382,4 +380,4 @@ void	ft_print_sig(int sig)
 	}
 }
 ```
-
+***
