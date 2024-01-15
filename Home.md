@@ -30,6 +30,7 @@ Por rápido queremos decir que si piensas que es está tardando mucho, probablem
 ***
 
 ## Funciones permitidas
+* Se permite usar la `libft`
 * `write`       ~ Escribe en un file descriptor
 * ft_printf y cualquier equivalente que TÚ hayas programado
 * `malloc`      ~ Reserva memoria
