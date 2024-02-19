@@ -2,10 +2,10 @@
 
 
 ## Parte Obligatoria
-* Debes crear un programa de comunicación en la forma de un cliente y un servidor.
-* El servidor debe lanzarse primero, tras lanzarse debe mostrar su PID.
-* El cliente tomará como parámetros:
-   * El PID del servidor.
+* Debes crear un programa de comunicación en la forma de un `cliente` y un `servidor`.
+* El `servidor` debe lanzarse primero, tras lanzarse debe mostrar su `PID`.
+* El `cliente` tomará como parámetros:
+   * El `PID` del servidor.
    * La string que debería mandarse.
 
 * El cliente debe comunicar la string pasada como parámetro al servidor. <br />
