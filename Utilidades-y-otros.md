@@ -1,4 +1,11 @@
 ***
+## Signals
+
+-> SIGINT -> Control + C <br/>
+-> SIGQUIT -> Control + 4 <br/>
+-> SIGTSTP -> Control + D <br/>
+***
+
 ##  Links de informacion
 
 [Kill](https://www.ibm.com/docs/en/zos/3.1.0?topic=functions-kill-send-signal-process)
