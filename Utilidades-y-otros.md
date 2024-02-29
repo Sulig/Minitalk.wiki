@@ -2,7 +2,7 @@
 ## Signals
 
 -> SIGINT -> Control + C <br/>
--> SIGQUIT -> Control + 4 <br/>
+-> SIGQUIT -> Control + \\ <br/>
 -> SIGTSTP -> Control + D <br/>
 ***
 
