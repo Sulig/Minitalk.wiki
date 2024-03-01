@@ -3,7 +3,7 @@
 
 -> SIGINT -> Control + C <br/>
 -> SIGQUIT -> Control + \\ <br/>
--> SIGTSTP -> Control + D <br/>
+-> SIGTSTP -> Control + Z, Control + C && Control + \\ |Stop signal by keyboard|<br/>
 ***
 
 ##  Links de informacion
